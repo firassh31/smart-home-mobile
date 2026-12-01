@@ -2,6 +2,8 @@
 
 Expo and React Native companion app for the MSHome web dashboard. It uses the same hosted API (Render) and supports parent and child accounts with SMS phone verification.
 
+> ⚠️ **Status:** SMS verification is not live yet. The hosted backend does not have Twilio credentials configured, so the OTP code is printed to the server logs instead of being sent by SMS.
+
 ## Run locally
 
 ```sh
